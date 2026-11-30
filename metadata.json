@@ -1,0 +1,6 @@
+{
+  "name": "ASHA Register",
+  "description": "Voice-first home visit register for ASHA community health workers with multilingual speech capture, deterministic warning flags, and spoken confirmations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
